@@ -1,5 +1,7 @@
-import React, { createContext, useContext, useState, useEffect, ReactNode } from "react";
-import { Language, translations } from "../i18n/translations";
+import { createContext, useContext, useState, useEffect } from "react";
+import type { ReactNode } from "react";
+import { translations } from "../i18n/translations";
+import type { Language } from "../i18n/translations";
 
 interface LanguageContextType {
     language: Language;

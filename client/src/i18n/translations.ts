@@ -15,7 +15,7 @@ export const translations = {
             logout: "Déconnexion"
         },
         home: {
-            heroTitle: "TENDANCES DE SAISON",
+            heroTitle: "TENDANCES DE SAISON (VERSION DEV)",
             heroDesc: "Restez à la pointe du style avec nos nouveautés vêtements, sneakers, accessoires et plus encore.",
             heroBtn: "Acheter",
             essentials: "LES ESSENTIELS",

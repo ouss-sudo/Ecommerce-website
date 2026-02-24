@@ -1,0 +1,7 @@
+node_modules/
+.env
+client/.env
+.env.production
+client/.env.production
+products_clean.json
+products_utf8.json

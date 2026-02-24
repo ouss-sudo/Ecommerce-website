@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const STRAPI_URL = import.meta.env.VITE_STRAPI_URL || "http://localhost:1337";
+export const STRAPI_URL = import.meta.env.VITE_STRAPI_URL !== undefined ? import.meta.env.VITE_STRAPI_URL : "http://localhost:1337";
 
 export const api = axios.create({
     baseURL: `${STRAPI_URL}/api`,
